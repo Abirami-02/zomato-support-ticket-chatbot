@@ -1,0 +1,121 @@
+ticket_id,user_message,prompt_tokens,completion_tokens,status_code,latency_ms
+ZOM-1001,Spilled food inside packaging bag (Ref #1),28,70,200,180
+ZOM-1002,Paneer tikka missing from my order (Ref #2),31,72,200,210
+ZOM-1003,Delivery is 45 minutes late and still not here (Ref #3),27,74,200,240
+ZOM-1004,Gravy leaked all over the biryani box (Ref #4),30,76,200,205
+ZOM-1005,"Received cold food, requesting a refund (Ref #5)",31,74,200,190
+ZOM-1006,Missing cold drink from my combo (Ref #6),24,51,200,230
+ZOM-1007,Wrong order delivered to my address (Ref #7),29,59,200,215
+ZOM-1008,Delivery partner never arrived (Ref #8),26,54,200,200
+ZOM-1009,Dessert box was completely crushed (Ref #9),31,65,200,225
+ZOM-1010,Charged twice for a single order (Ref #10),27,48,200,195
+ZOM-1011,Food quality was stale and inedible (Ref #11),33,71,200,180
+ZOM-1012,Rider was rude on the call (Ref #12),25,56,200,210
+ZOM-1013,Order marked delivered but not received (Ref #13),30,62,200,240
+ZOM-1014,Extra chutney I paid for is missing (Ref #14),28,53,429,60
+ZOM-1015,Curry spilled inside the delivery bag (Ref #15),32,67,200,190
+ZOM-1016,Late delivery during the lunch rush (Ref #16),23,50,200,230
+ZOM-1017,Half the items were missing from my cart (Ref #17),34,74,200,215
+ZOM-1018,Packaging seal was already broken (Ref #18),24,51,200,200
+ZOM-1019,Requested no onions but got onions (Ref #19),29,59,200,225
+ZOM-1020,App charged me after order cancellation (Ref #20),26,54,200,195
+ZOM-1021,Naan was burnt and hard (Ref #21),31,65,200,180
+ZOM-1022,Delivery took over an hour for 2 km (Ref #22),27,48,200,210
+ZOM-1023,Received someone else's order entirely (Ref #23),33,71,200,240
+ZOM-1024,Soft drink bottle was leaking (Ref #24),25,56,200,205
+ZOM-1025,Promo code was not applied at checkout (Ref #25),30,62,200,190
+ZOM-1026,Missing cold drink from my combo (Ref #26),28,53,200,230
+ZOM-1027,Wrong order delivered to my address (Ref #27),32,67,200,215
+ZOM-1028,Delivery partner never arrived (Ref #28),23,50,200,200
+ZOM-1029,Dessert box was completely crushed (Ref #29),34,74,200,225
+ZOM-1030,Charged twice for a single order (Ref #30),24,51,200,195
+ZOM-1031,Food quality was stale and inedible (Ref #31),29,59,200,180
+ZOM-1032,Rider was rude on the call (Ref #32),26,54,200,210
+ZOM-1033,Order marked delivered but not received (Ref #33),31,65,200,240
+ZOM-1034,Extra chutney I paid for is missing (Ref #34),27,48,200,205
+ZOM-1035,Curry spilled inside the delivery bag (Ref #35),33,71,200,190
+ZOM-1036,Late delivery during the lunch rush (Ref #36),25,56,200,230
+ZOM-1037,Half the items were missing from my cart (Ref #37),30,62,200,215
+ZOM-1038,Packaging seal was already broken (Ref #38),28,53,200,200
+ZOM-1039,Requested no onions but got onions (Ref #39),32,67,200,225
+ZOM-1040,App charged me after order cancellation (Ref #40),23,50,200,195
+ZOM-1041,Naan was burnt and hard (Ref #41),34,74,200,180
+ZOM-1042,Delivery took over an hour for 2 km (Ref #42),24,51,200,210
+ZOM-1043,Received someone else's order entirely (Ref #43),29,59,200,240
+ZOM-1044,Soft drink bottle was leaking (Ref #44),26,54,200,205
+ZOM-1045,Promo code was not applied at checkout (Ref #45),31,65,200,190
+ZOM-1046,Missing cold drink from my combo (Ref #46),27,48,200,230
+ZOM-1047,Wrong order delivered to my address (Ref #47),33,71,200,215
+ZOM-1048,Delivery partner never arrived (Ref #48),25,56,429,60
+ZOM-1049,Dessert box was completely crushed (Ref #49),30,62,200,225
+ZOM-1050,Charged twice for a single order (Ref #50),28,53,200,195
+ZOM-1051,Food quality was stale and inedible (Ref #51),32,67,200,180
+ZOM-1052,Rider was rude on the call (Ref #52),23,50,200,210
+ZOM-1053,Order marked delivered but not received (Ref #53),34,74,200,240
+ZOM-1054,Extra chutney I paid for is missing (Ref #54),24,51,200,205
+ZOM-1055,Curry spilled inside the delivery bag (Ref #55),29,59,200,190
+ZOM-1056,Late delivery during the lunch rush (Ref #56),26,54,200,230
+ZOM-1057,Half the items were missing from my cart (Ref #57),31,65,200,215
+ZOM-1058,Packaging seal was already broken (Ref #58),27,48,200,200
+ZOM-1059,Requested no onions but got onions (Ref #59),33,71,200,225
+ZOM-1060,App charged me after order cancellation (Ref #60),25,56,200,195
+ZOM-1061,Naan was burnt and hard (Ref #61),30,62,200,180
+ZOM-1062,Delivery took over an hour for 2 km (Ref #62),28,53,401,45
+ZOM-1063,Received someone else's order entirely (Ref #63),32,67,200,240
+ZOM-1064,Soft drink bottle was leaking (Ref #64),23,50,200,205
+ZOM-1065,Promo code was not applied at checkout (Ref #65),34,74,200,190
+ZOM-1066,Missing cold drink from my combo (Ref #66),24,51,200,230
+ZOM-1067,Wrong order delivered to my address (Ref #67),29,59,200,215
+ZOM-1068,Delivery partner never arrived (Ref #68),26,54,200,200
+ZOM-1069,Dessert box was completely crushed (Ref #69),31,65,200,225
+ZOM-1070,Charged twice for a single order (Ref #70),27,48,200,195
+ZOM-1071,Food quality was stale and inedible (Ref #71),33,71,200,180
+ZOM-1072,Rider was rude on the call (Ref #72),25,56,200,210
+ZOM-1073,Order marked delivered but not received (Ref #73),30,62,200,240
+ZOM-1074,Extra chutney I paid for is missing (Ref #74),28,53,200,205
+ZOM-1075,Curry spilled inside the delivery bag (Ref #75),32,67,200,190
+ZOM-1076,Late delivery during the lunch rush (Ref #76),23,50,200,230
+ZOM-1077,Half the items were missing from my cart (Ref #77),34,74,200,215
+ZOM-1078,Packaging seal was already broken (Ref #78),24,51,200,200
+ZOM-1079,Requested no onions but got onions (Ref #79),29,59,200,225
+ZOM-1080,App charged me after order cancellation (Ref #80),26,54,200,195
+ZOM-1081,Naan was burnt and hard (Ref #81),31,65,200,180
+ZOM-1082,Delivery took over an hour for 2 km (Ref #82),27,48,200,210
+ZOM-1083,Received someone else's order entirely (Ref #83),33,71,200,240
+ZOM-1084,Soft drink bottle was leaking (Ref #84),25,56,200,205
+ZOM-1085,Promo code was not applied at checkout (Ref #85),30,62,200,190
+ZOM-1086,Missing cold drink from my combo (Ref #86),28,53,200,230
+ZOM-1087,Wrong order delivered to my address (Ref #87),32,67,200,215
+ZOM-1088,Delivery partner never arrived (Ref #88),23,51,200,200
+ZOM-1089,Dessert box was completely crushed (Ref #89),34,75,200,225
+ZOM-1090,Charged twice for a single order (Ref #90),24,52,429,60
+ZOM-1091,Food quality was stale and inedible (Ref #91),29,60,200,180
+ZOM-1092,Rider was rude on the call (Ref #92),26,55,200,210
+ZOM-1093,Order marked delivered but not received (Ref #93),31,66,200,240
+ZOM-1094,Extra chutney I paid for is missing (Ref #94),27,49,200,205
+ZOM-1095,Curry spilled inside the delivery bag (Ref #95),33,72,200,190
+ZOM-1096,Late delivery during the lunch rush (Ref #96),25,57,200,230
+ZOM-1097,Half the items were missing from my cart (Ref #97),30,63,200,215
+ZOM-1098,Packaging seal was already broken (Ref #98),28,54,200,200
+ZOM-1099,Requested no onions but got onions (Ref #99),32,68,200,225
+ZOM-1100,App charged me after order cancellation (Ref #100),23,51,200,195
+ZOM-1101,Naan was burnt and hard (Ref #101),34,75,200,180
+ZOM-1102,Delivery took over an hour for 2 km (Ref #102),24,52,200,210
+ZOM-1103,Received someone else's order entirely (Ref #103),29,60,200,240
+ZOM-1104,Soft drink bottle was leaking (Ref #104),26,55,500,900
+ZOM-1105,Promo code was not applied at checkout (Ref #105),31,66,200,190
+ZOM-1106,Missing cold drink from my combo (Ref #106),27,49,200,230
+ZOM-1107,Wrong order delivered to my address (Ref #107),33,72,200,215
+ZOM-1108,Delivery partner never arrived (Ref #108),25,57,200,200
+ZOM-1109,Dessert box was completely crushed (Ref #109),30,63,200,225
+ZOM-1110,Charged twice for a single order (Ref #110),28,54,200,195
+ZOM-1111,Food quality was stale and inedible (Ref #111),32,68,200,180
+ZOM-1112,Rider was rude on the call (Ref #112),23,51,200,210
+ZOM-1113,Order marked delivered but not received (Ref #113),34,75,200,240
+ZOM-1114,Extra chutney I paid for is missing (Ref #114),24,52,200,205
+ZOM-1115,Curry spilled inside the delivery bag (Ref #115),29,60,200,190
+ZOM-1116,Late delivery during the lunch rush (Ref #116),26,55,200,230
+ZOM-1117,Half the items were missing from my cart (Ref #117),31,66,200,215
+ZOM-1118,Packaging seal was already broken (Ref #118),27,49,200,200
+ZOM-1119,Requested no onions but got onions (Ref #119),33,72,200,225
+ZOM-1120,App charged me after order cancellation (Ref #120),25,57,200,195
